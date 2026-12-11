@@ -1,0 +1,6 @@
+docs/
+share/
+graft/
+.claude/
+tools/
+*.md

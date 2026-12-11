@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 440" width="1200" height="440" role="img" aria-label="Sangam: every berth, crane and truck, one live plan">
+  <style>
+    .t{font-family:Georgia,'Times New Roman',serif}
+    .m{font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+    .s{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+    .flow{stroke-dasharray:6 8;animation:f 1.2s linear infinite}
+    @keyframes f{to{stroke-dashoffset:-28}}
+    .pulse{animation:p 2.4s ease-in-out infinite;transform-origin:center;transform-box:fill-box}
+    @keyframes p{0%,100%{opacity:.35;transform:scale(1)}50%{opacity:1;transform:scale(1.12)}}
+    .ring{animation:r 3s ease-out infinite;transform-origin:center;transform-box:fill-box}
+    @keyframes r{0%{opacity:.7;transform:scale(.6)}100%{opacity:0;transform:scale(1.8)}}
+    .chip1{animation:c 9s infinite}.chip2{animation:c 9s 3s infinite}.chip3{animation:c 9s 6s infinite}
+    @keyframes c{0%{opacity:0}4%,30%{opacity:1}34%,100%{opacity:0}}
+    .truck{animation:tr 5s linear infinite}
+    @keyframes tr{0%{transform:translateX(0)}100%{transform:translateX(120px)}}
+  </style>
+  <rect width="1200" height="440" fill="#fafafa"/>
+  <g stroke="#09090b" stroke-opacity=".06"><path d="M0 40H1200M0 80H1200M0 120H1200M0 160H1200M0 200H1200M0 240H1200M0 280H1200M0 320H1200M0 360H1200M0 400H1200"/><path d="M40 0V440M80 0V440M120 0V440M160 0V440M200 0V440M240 0V440M280 0V440M320 0V440M360 0V440M400 0V440M440 0V440M480 0V440M520 0V440M560 0V440M600 0V440M640 0V440M680 0V440M720 0V440M760 0V440M800 0V440M840 0V440M880 0V440M920 0V440M960 0V440M1000 0V440M1040 0V440M1080 0V440M1120 0V440M1160 0V440"/></g>
+  <text x="600" y="92" text-anchor="middle" class="t" font-size="58" fill="#09090b">Every berth, crane and truck.</text>
+  <text x="600" y="150" text-anchor="middle" class="t" font-size="58" fill="#1d3cff">One live plan.</text>
+  <!-- inputs -->
+  <g class="s" font-size="13" fill="#09090b">
+    <g><circle cx="150" cy="230" r="22" fill="#fff" stroke="#09090b" stroke-opacity=".2"/><text x="150" y="235" text-anchor="middle" class="m" font-size="11">ship</text><text x="150" y="270" text-anchor="middle" fill="#5f6068">AIS</text></g>
+    <g><circle cx="150" cy="300" r="22" fill="#fff" stroke="#09090b" stroke-opacity=".2"/><text x="150" y="305" text-anchor="middle" class="m" font-size="11">crane</text><text x="150" y="340" text-anchor="middle" fill="#5f6068">moves</text></g>
+    <g><circle cx="150" cy="370" r="22" fill="#fff" stroke="#09090b" stroke-opacity=".2"/><text x="150" y="375" text-anchor="middle" class="m" font-size="11">truck</text><text x="150" y="410" text-anchor="middle" fill="#5f6068">fuel · duty</text></g>
+  </g>
+  <g fill="none" stroke="#1d3cff" stroke-width="1.5" class="flow"><path d="M172 230C260 230 300 300 380 300"/><path d="M172 300H380"/><path d="M172 370C260 370 300 300 380 300"/></g>
+  <!-- conductor -->
+  <rect x="380" y="255" width="440" height="90" rx="12" fill="#fff" stroke="#09090b" stroke-opacity=".15"/>
+  <circle class="ring" cx="600" cy="300" r="40" fill="none" stroke="#1d3cff"/>
+  <circle class="pulse" cx="600" cy="300" r="8" fill="#1d3cff"/>
+  <text x="600" y="282" text-anchor="middle" class="m" font-size="12" fill="#5f6068">the Conductor</text>
+  <g class="s" font-size="14" text-anchor="middle" fill="#09090b">
+    <g class="chip1"><text x="600" y="330">Berth MSC ANNA at B3, not B1 · saves 6 min est.</text></g>
+    <g class="chip2"><text x="600" y="330">Lend QC-09 from B4 · no crane crossing</text></g>
+    <g class="chip3"><text x="600" y="330">T-014 + D-031 · fuel, duty hours, hazmat ok</text></g>
+  </g>
+  <!-- outputs -->
+  <g fill="none" stroke="#1d3cff" stroke-width="1.5" class="flow"><path d="M820 300H1030"/><path d="M820 300C900 300 960 230 1030 230"/><path d="M820 300C900 300 960 370 1030 370"/></g>
+  <g class="s" font-size="13" fill="#09090b">
+    <g><circle cx="1050" cy="230" r="22" fill="#fff" stroke="#09090b" stroke-opacity=".2"/><text x="1050" y="235" text-anchor="middle" class="m" font-size="11">berth</text></g>
+    <g><circle cx="1050" cy="300" r="22" fill="#fff" stroke="#09090b" stroke-opacity=".2"/><text x="1050" y="305" text-anchor="middle" class="m" font-size="11">truck</text></g>
+    <g><circle cx="1050" cy="370" r="22" fill="#fff" stroke="#09090b" stroke-opacity=".2"/><text x="1050" y="375" text-anchor="middle" class="m" font-size="11">rake</text></g>
+  </g>
+  <g class="truck"><rect x="500" y="404" width="14" height="8" fill="#09090b"/><rect x="514" y="406" width="6" height="6" fill="#1d3cff"/></g>
+  <path d="M470 416H760" stroke="#09090b" stroke-opacity=".25"/>
+  <text x="600" y="190" text-anchor="middle" class="m" font-size="13" fill="#5f6068">NavUtkarsh × Leo Hackathon 2026 · PS-02 PortSync</text>
+</svg>

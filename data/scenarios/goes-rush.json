@@ -1,0 +1,37 @@
+{
+  "id": "goes-rush",
+  "name": "GOES rush: 4 h, 3 surges, B6 in maintenance",
+  "horizonS": 14400,
+  "hardCapS": 43200,
+  "ships": {
+    "count": [36, 40],
+    "surges": [{ "atS": 2400, "widthS": 900 }, { "atS": 6600, "widthS": 900 }, { "atS": 10200, "widthS": 900 }],
+    "surgeShare": 0.5,
+    "lastArrivalS": 13200,
+    "moves": [24, 48],
+    "length": [140, 330],
+    "draft": [7, 13.5],
+    "priorityWeights": [0.2, 0.5, 0.3],
+    "reeferMax": 8,
+    "imdgMax": 3,
+    "windowS": 5400
+  },
+  "timing": { "berthingS": 900, "unberthingS": 420, "craneMoveS": 40, "craneMoveMps": 3, "batchS": 15, "prestageLeadS": 90, "sampleS": 60 },
+  "cranes": { "cycleMeanS": 25, "cycleCv": 0.25, "perBerth": 3 },
+  "trucks": {
+    "count": 60, "speedMps": 6.5, "fuelPctRange": [35, 100], "healthRange": [0.6, 1],
+    "tankL": 120, "burnLPerKm": 1.6, "idleLPerH": 3, "refuelReservePct": 15, "refuelS": 240,
+    "yardHandleS": 40, "hazmatSwapS": 150, "dutyHoursMax": 8
+  },
+  "drivers": { "count": 72, "shifts": 3, "shiftChangeS": 7200, "maxDutyMin": 480, "hazmatShare": 0.3, "startDutyMin": [360, 180, 0] },
+  "yard": { "congestionAbove": 0.85, "reeferShare": 0.06, "imdgShare": 0.025 },
+  "gate": { "roadShare": 0.5, "dwellMeanS": 2700, "dwellCv": 0.6, "dwellMinS": 900 },
+  "rakes": {
+    "everyS": 2400, "firstDepartS": 2400, "capacity": 90, "loadWindowS": 1800, "cutoffLeadS": 300, "loadBaseS": 6,
+    "destinations": ["ICD Tughlakabad", "ICD Dadri", "ICD Ludhiana"]
+  },
+  "roadDestinations": ["Pune", "Nashik", "Surat", "Bhiwandi", "Aurangabad"],
+  "owners": ["TCLU", "MSCU", "CMAU", "HLXU"],
+  "shipNamePrefix": ["MSC", "CMA CGM", "MAERSK", "ONE", "EVER", "HAPAG", "COSCO", "ZIM"],
+  "shipNames": ["ANNA", "KOLKATA", "VADHAVAN", "SAGAR", "MUMBAI", "ARIES", "ORION", "TAURUS", "ALTAIR", "VEGA", "LYRA", "CETUS", "DRACO", "PAVO", "GRUS", "HYDRA", "MENSA", "NORMA", "PICTOR", "RETICULUM", "SERPENS", "TUCANA", "VOLANS", "CRUX", "ARA", "LUPUS", "LEPUS", "MUSCA", "APUS", "ANTLIA", "CAELUM", "COLUMBA", "FORNAX", "HOROLOGIUM", "LACERTA", "OCTANS", "PYXIS", "SEXTANS", "TELESCOPIUM", "VELA"]
+}

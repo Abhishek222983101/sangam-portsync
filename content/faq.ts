@@ -1,0 +1,8 @@
+export const FAQ = [
+  { q: "Is the data real?", a: "No, and every number on screen says so. The port is a seeded simulation of a six-berth container terminal. Each figure is tagged sim, est. or planned. Impact numbers come only from the Proof page, never from a slide." },
+  { q: "What is a GOES port here?", a: "The booklet describes a port where each ship gets a window of five to seven minutes at the berth. We read that as an arrival-and-departure rhythm, so Sangam plans trucks, drivers and yard slots before the ship touches the quay, the way an F1 crew stages before a pit stop." },
+  { q: "Why not just use the terminal's operating system?", a: "A terminal operating system such as Navis N4 plans one terminal's yard and cranes. Sangam plans the chain around it: berth, cranes, trucks, drivers, yard, rail and road together, and proves each plan on a copy of the port first." },
+  { q: "What does the operator still decide?", a: "Everything that matters. Sangam recommends. Each decision shows its inputs, the options it rejected, and the safety checks it passed. The operator approves or overrides, and an override is recorded." },
+  { q: "What happens after the hackathon?", a: "Shadow mode at one terminal: Sangam runs beside the real plan and only watches. Then a live pilot, then several terminals. The Vision page lists every module and says which ones run today." },
+  { q: "Can it run at Vadhavan?", a: "Vadhavan is planned for 298 million tonnes a year, with the first phase targeted for 2030. A port built from scratch can adopt a twin from day one. That is the case for building it now." },
+] as const;

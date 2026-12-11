@@ -1,0 +1,14 @@
+import { chromium } from "playwright";
+const base = process.argv[2] ?? "http://localhost:3111"; const out = "docs/assets";
+const b = await chromium.launch(); const p = await b.newPage({ viewport: { width: 1440, height: 900 }, deviceScaleFactor: 1 });
+const nav = async (l) => { await p.locator("header nav a", { hasText: l }).click(); await p.waitForTimeout(1500); };
+await p.goto(base + "/", { waitUntil: "networkidle" }); await p.waitForTimeout(2500); await p.screenshot({ path: `${out}/shot-landing.png` });
+await p.goto(base + "/twin", { waitUntil: "networkidle" });
+await p.getByRole("button", { name: /Run the day/ }).click(); await p.waitForTimeout(13000);
+await p.getByRole("button", { name: /Pause/ }).click(); await p.evaluate(() => window.scrollTo(0, 330)); await p.waitForTimeout(500); await p.screenshot({ path: `${out}/shot-twin.png` });
+await p.evaluate(() => window.scrollTo(0, 0)); await p.getByRole("button", { name: /Crane fault/ }).click(); await p.waitForTimeout(2200);
+await nav("Decisions"); await p.evaluate(() => window.scrollTo(0, 380)); await p.waitForTimeout(400); await p.screenshot({ path: `${out}/shot-decision.png` });
+await nav("What-if"); await p.getByRole("button", { name: /Crane fault/ }).first().click(); await p.waitForTimeout(3500); await p.evaluate(() => window.scrollTo(0, 640)); await p.waitForTimeout(300); await p.screenshot({ path: `${out}/shot-whatif.png` });
+await nav("Proof"); await p.evaluate(() => window.scrollTo(0, 360)); await p.waitForTimeout(500); await p.screenshot({ path: `${out}/shot-proof.png` });
+await p.goto(base + "/vision", { waitUntil: "networkidle" }); await p.evaluate(() => window.scrollTo(0, 420)); await p.waitForTimeout(800); await p.screenshot({ path: `${out}/shot-vision.png` });
+await b.close();

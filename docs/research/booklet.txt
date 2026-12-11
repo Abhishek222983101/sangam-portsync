@@ -1,0 +1,1062 @@
+                    NAVUTKARSH × LEO HACKATHON 2026                                         |   ONLINE ROUND
+
+
+
+
+                Problem Statements
+                                 Choose a challenge. Build a solution. Create impact.
+
+
+
+                MAHSR Connect                TRANSPORT AND MOBILITY
+01              Integrated digital passenger platform for high-speed rail
+
+
+                PortSync         PORTS AND LOGISTICS
+02              Smart digital twin and intelligent resource platform for a GOES port
+
+
+                ResearchGraph               AI AND RESEARCH TOOLS
+03              AI-powered visual research workspace with an evolving team of agents
+
+
+                FactoryPulse            INDUSTRY AND SAFETY
+04              Smart industrial workforce, production and safety management
+
+
+                OpenForge            HARDWARE AND IOT
+05              Open innovation track for hardware and embedded builders
+
+
+
+
+                           Stay updated. Join the community and register on the portal.
+
+J   O   I   N      U   S                                               V    I   S   I   T       T   H   E
+
+WhatsApp Community                                                     Hackathon Portal
+https://chat.whatsapp.com/FWNxT0x1ZGYA6KPFBgyjrL                       https://navutkarsh.pages.dev/
+
+
+
+
+                            I D E A S    T O D A Y    F O R    A   B E T T E R          T O M O R R O W
+
+                               NavUtkarsh × Leo Hackathon | Innovation for a Brighter Tomorrow
+NAVUTKARSH × LEO HACKATHON 2026                                                                           Guidelines | Online Round
+
+
+
+
+Welcome
+NavUtkarsh × Leo Hackathon is a hackathon built around one idea: turn good ideas into real impact. This booklet
+contains the five problem statements for the online round. Each one is a real-world challenge. Pick the one that excites
+you most, understand the problem deeply, and show us a smart, working solution. The hackathon has two rounds: an
+online Round 1, and a 12-hour offline Grand Finale at Viraj International School, Boisar, Palghar on 26 December 2026.
+Each problem statement is followed by a one-page brief: the problem, expected solution, features, additional points and
+what is necessary to implement.
+
+A. PROBLEM STATEMENTS AT A GLANCE
+
+ No.           Problem Statement           Domain                     Core Challenge
+
+ 01            MAHSR Connect               Transport and Mobility     One platform for every stage of a bullet train journey
+
+                                                                      Synchronize ships, cranes, vehicles and dispatch with a
+ 02            PortSync                    Ports and Logistics
+                                                                      digital twin
+
+                                                                      A visual research map worked on by an evolving team of
+ 03            ResearchGraph               AI and Research Tools
+                                                                      AI agents
+
+                                                                      Connect workers, machines, production, safety and
+ 04            FactoryPulse                Industry and Safety
+                                                                      maintenance
+
+                                                                      Your own hardware idea, or the physical side of any
+ 05            OpenForge                   Hardware and IoT
+                                                                      suitable statement
+
+
+B. GUIDELINES FOR TEAMS
+  Eligibility: undergraduate and final-year engineering, diploma, B.Sc. IT, computer science and other interested students.
+  Cross-college teams are welcome.
+  Team size: 2 to 4 members. Each team submits one idea for one problem statement.
+  What to submit: a clear idea that explains the problem, your solution, key features, innovation, technology and impact,
+  along with a working prototype of the core flow.
+  Data: where real data or live systems are not available, simulated or sample data is perfectly acceptable.
+  Technology: the technology stack is open. Use whatever tools, languages and platforms suit your idea best.
+  Compare and learn: include a short comparison with existing systems or related work, and explain what makes your
+  approach different.
+  Ownership: teams retain the intellectual property rights to their idea and prototype.
+
+
+C. WHAT WE LOOK FOR
+
+ Area                                  What it means
+
+ Problem understanding                 A clear grasp of the real problem and who it affects
+
+ Innovation                            A fresh idea or a smart, creative use of technology
+
+ Feasibility                           A realistic design that could work beyond the demo
+
+ Prototype                             A working demonstration of the core flow
+
+ Impact                                Clear, measurable benefit to users and the wider community
+
+
+
+   NOTE A presentation template will be provided to all registered teams. Please prepare your submission using
+   the template shared with you.
+
+
+
+
+NavUtkarsh × Leo Hackathon | Problem Statements · Online Round                                                             Page 2
+NAVUTKARSH × LEO HACKATHON 2026                                                           Problem Statement 01 | MAHSR Connect
+
+
+
+
+      PROBLEM                 TRANSPORT AND MOBILITY
+     STATEMENT
+
+                              MAHSR Connect
+      01                      Integrated Digital Passenger Platform for High-Speed Rail (Bullet Train)
+
+
+
+1. PROBLEM OVERVIEW
+Passengers travelling on the high-speed rail (bullet train) need information across several stages of their journey:
+planning, booking, station navigation, boarding and live travel updates. Today these needs are spread across
+separate services, which makes a premium journey feel disjointed.
+
+The challenge is to design a single passenger-facing platform that brings these services together.
+
+
+   SCOPE Bullet train passenger experience only. Not the general railway network.
+
+
+2. OBJECTIVE
+Create a platform that supports the full passenger journey:
+
+      Plan          →          Book        →      Navigate       →     Board        →        Travel      →       Arrive
+
+
+3. KEY FEATURES
+
+  A. Journey Planner                                                 B. Ticket and Seat Booking
+     High-speed rail timetable                                        Passenger details and fare
+     Source to destination search                                     Coach selection
+     Intermediate stations                                            Interactive seat map
+     Departure and arrival times                                      Booking confirmation
+     Journey duration                                                 QR ticket
+
+
+
+  C. Live Train Status                                               D. Platform and Boarding
+     Current location and train status                                Platform number
+     Next station and ETA                                             Boarding time and status
+     Delay information                                                Gate information
+                                                                      Platform-change alerts
+                                                                      Coach information
+
+
+
+  E. Station Navigation                                              F. Journey Mode
+     Guided route: Entry → Security → Platform → Coach →              Switches on after boarding
+     Seat                                                             Current location → Next station → ETA
+     Parking and taxi                                                 Destination, coach and seat at a glance
+     Facilities
+     Accessibility services
+
+
+
+  G. Smart Notifications
+     “Your train departs in 30 minutes.”
+     “Proceed to Platform 2.”
+     “Platform changed from 1 → 2.”
+     “Your destination is approaching.”
+
+
+
+
+NavUtkarsh × Leo Hackathon | Problem Statements · Online Round                                                         Page 3
+NAVUTKARSH × LEO HACKATHON 2026                                                               Problem Statement 01 | MAHSR Connect
+
+
+
+
+4. COMPLETE JOURNEY FLOW
+The end-to-end passenger journey, from searching a train to the destination alert:
+
+         1 Search Journey                 →               2 Select Train                 →                3 Book Seat
+
+            4 QR Ticket                   →            5 Station Navigation              →          6 Platform and Boarding
+
+          7 Journey Mode                  →              8 Live Updates                  →            9 Destination Alert
+
+
+5. INNOVATION SCOPE
+Teams may enhance the platform with:
+  AI travel assistant                                                    Predictive delay alerts
+  Voice assistance                                                       Accessibility assistance
+  Multilingual support                                                   Personalized notifications
+  Smart station navigation
+
+Prototype data: teams may use simulated schedules, train locations and seat data where real-time operational APIs are
+unavailable.
+
+6. EXPECTED OUTCOME
+Create a single connected passenger experience instead of separate services for:
+
+         Schedule              →              Ticket               →             Seat                 →        Station
+
+          Platform             →          Train Status             →         Notifications
+
+
+
+                                                    F I N A L    C H A L L E N G E
+
+
+                                    ONE JOURNEY. ONE PLATFORM.
+         Design a unified digital passenger experience for high-speed rail that makes every stage of the journey, from
+                                    booking to arrival, simpler, smarter and more connected.
+
+
+
+
+NavUtkarsh × Leo Hackathon | Problem Statements · Online Round                                                              Page 4
+NAVUTKARSH × LEO HACKATHON 2026                                                           Problem Statement 01 | MAHSR Connect · Brief
+
+
+
+
+     SOLUTION BRIEF         ·    PROBLEM STATEMENT 01            ·   TRANSPORT AND MOBILITY
+
+     MAHSR Connect at a glance
+
+1. PROBLEM STATEMENT
+Bullet train passengers need information at every stage of their trip: planning, booking, station navigation, boarding and
+live travel updates. Today these needs are spread across separate services, so a premium journey feels disjointed. Build
+one passenger-facing platform that brings them together.
+
+   SCOPE Bullet train passenger experience only. Not the general railway network.
+
+
+2. EXPECTED SOLUTION
+  A single app that carries the passenger through the whole journey, from searching a train to the destination alert.
+  One connected experience for schedule, ticket, seat, station, platform, train status and notifications, instead of separate
+  services.
+  A working prototype of the core flow, using simulated schedules, train locations and seat data where real-time APIs are
+  unavailable.
+
+      Plan          →           Book      →       Navigate           →     Board         →          Travel     →        Arrive
+
+
+3. FEATURES TO BUILD
+  Journey planner: timetable, source to destination                      Station navigation: guided route Entry → Security →
+  search, intermediate stations, timings and duration                    Platform → Coach → Seat, parking and taxi, facilities,
+  Ticket and seat booking: passenger details, fare,                      accessibility services
+  coach selection, interactive seat map, QR ticket                       Journey mode: switches on after boarding and shows
+  Live train status: current location, next station and                  location, next station, ETA, coach and seat
+  ETA, delay information                                                 Smart notifications: departure reminder, platform and
+  Platform and boarding: platform number, boarding                       platform-change alerts, destination approaching
+  time, gate, platform-change alerts, coach information
+
+4. ADDITIONAL POINTS
+Optional enhancements that strengthen innovation. Pick the ones that fit your idea.
+  AI travel assistant                                                    Predictive delay alerts
+  Voice assistance                                                       Accessibility assistance
+  Multilingual support                                                   Personalized notifications
+  Smart station navigation
+
+5. NECESSARY TO IMPLEMENT
+  A working demo of the full flow: search → select train → book seat → QR ticket → station navigation → boarding → journey
+  mode → live updates → destination alert.
+  Simulated data is acceptable for schedules, train locations and seat availability.
+  Stay within the bullet train scope; do not design for the general railway network.
+  Include a short comparison with existing systems and explain what makes your approach different.
+  Prepare the submission in the presentation template shared with registered teams.
+
+
+
+
+NavUtkarsh × Leo Hackathon | Problem Statements · Online Round                                                                Page 5
+NAVUTKARSH × LEO HACKATHON 2026                                                                   Problem Statement 02 | PortSync
+
+
+
+
+      PROBLEM               PORTS AND LOGISTICS
+     STATEMENT
+
+                            PortSync
+      02                    Smart Digital Twin and Intelligent Resource Platform for a GOES Port
+
+
+
+1. PROBLEM OVERVIEW
+A GOES port is a high-throughput hub where many ships arrive, dock and depart at the same time. To keep the port
+efficient, each ship spends only about 5 to 7 minutes at the berth, and all cargo loading and unloading must be
+completed in that window. At this speed, a small delay in one resource ripples through the whole operation.
+
+The resources involved (docks, cranes, vehicles, drivers, warehouses and rail or road dispatch) are largely coordinated
+by hand. As the scale of operations grows, manual coordination becomes increasingly difficult, and the port needs
+intelligent digital management.
+
+The challenge is to design one connected platform that sees every resource, synchronizes them and recommends the
+best decision at every step.
+
+
+   SCOPE The operations of a single GOES port, from ship arrival to rail or road dispatch.
+
+
+2. PAIN POINTS TO SOLVE
+  Manual resource allocation: cranes, vehicles and                   Poor coordination: ship, yard, warehouse and dispatch
+  drivers assigned by people, not data                               teams work in silos
+  Idle cranes and vehicles: equipment waits while other              No centralized visibility: no single live view of the
+  resources are late                                                 whole port
+  Container waiting time: containers sit in the yard                 Delayed dispatch: cargo leaves late by rail or road
+  longer than necessary
+  Dock congestion: berths and approach routes clog at
+  peak arrivals
+
+3. OBJECTIVE
+Create a platform that automates and supports the full port flow:
+
+       Ship Arrives            →        Dock Allocation          →    Crane Assignment          →      Vehicle Allocation
+
+    Driver Assignment          →          Warehouse              →   Rail / Road Dispatch
+
+
+4. KEY FEATURES
+
+  A. Live Operations Dashboard                                       B. Ship and Dock Management
+     Real-time view of ships, cranes, vehicles, drivers, docks        Ship arrival tracking with priority, cargo load and ETA
+     and containers                                                   Berth status: occupied, vacant, under maintenance
+     Port health score and KPIs such as turnaround time,              Automatic dock allocation
+     fleet availability and dock occupancy
+
+
+
+  C. Smart Resource Allocation                                       D. Fleet, Driver and Equipment
+     Evaluates vehicle, driver and crane availability, dock           Vehicle registry with fuel level, health and status
+     occupancy, fuel level, equipment health, container               Driver duty status and trip management
+     priority, warehouse capacity and distance
+                                                                      Maintenance scheduling
+     Recommends the best vehicle, driver, crane and
+     estimated dispatch time
+
+
+
+
+NavUtkarsh × Leo Hackathon | Problem Statements · Online Round                                                              Page 6
+NAVUTKARSH × LEO HACKATHON 2026                                                                      Problem Statement 02 | PortSync
+
+
+
+
+  E. Container Logistics and Tracking                                  F. Warehouse and Dispatch
+     Lifecycle board: waiting queue → allocated → loading                 Warehouse and yard capacity monitoring with early
+     slot → in transit → delivered                                        warnings
+     Tracking by container ID, bill of lading or booking                  Rail and road dispatch planning
+     number
+     Yard location and condition data for sensitive cargo
+
+
+
+  G. Alerts, Reports and Analytics
+     Instant alerts for docking events, gate passes and
+     capacity limits
+     Fuel, utilization and trip analytics with AI insights
+
+
+5. DIGITAL TWIN CONCEPT
+Teams should build a digital twin: a live virtual replica of the port that mirrors ships on approach, berth status, crane
+activity, trucks on the move and rail yard load. The twin lets operators watch the port as it runs, test “what if” scenarios,
+and gives the recommendation engine a true picture of the port.
+
+6. INNOVATION SCOPE
+Teams may enhance the platform with:
+  AI-based demand forecasting and predictive                             Carbon emission monitoring and sustainability reporting
+  maintenance                                                            Drone-assisted surveillance
+  IoT sensors for equipment monitoring                                   Blockchain-enabled documentation and customs
+  GPS-based live vehicle tracking                                        integration
+  Offline-capable tracking for areas with poor connectivity              Voice or chat assistant for operators
+
+Prototype data: teams may use simulated ship schedules, container data and equipment status where real operational
+data is unavailable.
+
+7. EXPECTED OUTCOME
+  Reduced ship and container turnaround time                             Real-time visibility across the whole port
+  Optimized use of cranes, vehicles and drivers, with less               Faster, data-driven decisions
+  idle time                                                              A scalable base for future smart ports
+  Lower operational and fuel cost
+
+
+                                                     F I N A L   C H A L L E N G E
+
+
+                                 ONE PLATFORM. SMARTER PORTS.
+        Design a unified, intelligent platform that synchronizes every resource in a GOES port to make it faster, smarter
+                                                        and more efficient.
+
+
+
+
+NavUtkarsh × Leo Hackathon | Problem Statements · Online Round                                                              Page 7
+NAVUTKARSH × LEO HACKATHON 2026                                                                  Problem Statement 02 | PortSync · Brief
+
+
+
+
+     SOLUTION BRIEF         ·   PROBLEM STATEMENT 02             ·   PORTS AND LOGISTICS
+
+     PortSync at a glance
+
+1. PROBLEM STATEMENT
+A GOES port is a high-throughput hub where each ship spends only about 5 to 7 minutes at the berth. Docks, cranes,
+vehicles, drivers, warehouses and rail or road dispatch are largely coordinated by hand, so a small delay ripples through
+the whole operation. Build one connected platform that sees every resource, synchronizes them and recommends the
+best decision at every step.
+
+   SCOPE The operations of a single GOES port, from ship arrival to rail or road dispatch.
+
+
+2. EXPECTED SOLUTION
+  A live platform and digital twin of the port that mirrors ships on approach, berth status, crane activity, trucks on the move
+  and rail yard load.
+  A recommendation engine that suggests the best vehicle, driver, crane and estimated dispatch time, and lets operators
+  test “what if” scenarios.
+  Less idle equipment, shorter container waiting time, smoother dispatch and one live view of the whole port.
+
+       Ship Arrives             →       Dock Allocation              →    Crane Assignment           →      Vehicle Allocation
+
+    Driver Assignment           →         Warehouse                  →   Rail / Road Dispatch
+
+
+3. FEATURES TO BUILD
+  Live operations dashboard: ships, cranes, vehicles,                    Container logistics and tracking: lifecycle board from
+  drivers, docks, containers, port health score and KPIs                 waiting queue to delivered, tracking by container ID, bill
+  Ship and dock management: arrival tracking with                        of lading or booking number
+  priority, cargo load and ETA, berth status, automatic                  Warehouse and dispatch: capacity monitoring with
+  dock allocation                                                        early warnings, rail and road dispatch planning
+  Smart resource allocation: weighs availability, fuel,                  Alerts, reports and analytics: docking events, gate
+  equipment health, container priority, warehouse                        passes, capacity limits, fuel, utilization and trip analytics
+  capacity and distance
+  Fleet, driver and equipment: vehicle registry, duty
+  status, trip management, maintenance scheduling
+
+4. ADDITIONAL POINTS
+Optional enhancements that strengthen innovation. Pick the ones that fit your idea.
+  AI-based demand forecasting and predictive                             Carbon emission monitoring and sustainability reporting
+  maintenance                                                            Drone-assisted surveillance
+  IoT sensors for equipment monitoring                                   Blockchain-enabled documentation and customs
+  GPS-based live vehicle tracking                                        integration
+  Offline-capable tracking for poor connectivity                         Voice or chat assistant for operators
+
+5. NECESSARY TO IMPLEMENT
+  A digital twin that updates live and supports “what if” testing.
+  Automatic allocation of dock, crane, vehicle and driver with a clear recommendation shown to the operator.
+  Simulated ship schedules, container data and equipment status are acceptable where real data is unavailable.
+  Show measurable impact: turnaround time, idle time, dock occupancy or fuel cost.
+  Include a short comparison with existing systems and explain what makes your approach different.
+
+
+
+
+NavUtkarsh × Leo Hackathon | Problem Statements · Online Round                                                                  Page 8
+NAVUTKARSH × LEO HACKATHON 2026                                                           Problem Statement 03 | ResearchGraph
+
+
+
+
+      PROBLEM               AI AND RESEARCH TOOLS
+     STATEMENT
+
+                            ResearchGraph
+      03                    An AI-Powered Visual Research Workspace with an Evolving Team of Agents
+
+
+
+1. PROBLEM OVERVIEW
+Modern research is scattered. A single topic can involve papers, datasets, code, notebooks, documentation, notes and
+dozens of open browser tabs. As the work grows, researchers lose track of how sources relate, why a page was opened
+and what was already tried. Reproducing a result adds more friction: setup errors, missing dependencies and failed
+experiments rarely leave behind knowledge that helps next time.
+
+Two gaps sit side by side:
+  The organization gap: a linear list of tabs and files cannot show how ideas, sources and questions connect.
+  The execution gap: researchers spend more time managing tools, environments and experiments than thinking about
+  the research question.
+The challenge is to build one environment that closes both gaps: a visual map of the research, worked on together by
+the researcher and a team of AI agents.
+
+
+   SCOPE A single-researcher workspace that can be shared with collaborators. It must run on a laptop CPU or
+   free-tier cloud resources.
+
+
+2. OBJECTIVE
+Create a platform that supports the full research loop:
+
+     Collect        →      Organize       →     Understand       →   Experiment     →       Learn        →          Share
+
+
+3. KEY FEATURES
+
+  A. Visual Research Workspace                                       B. Automatic Organization
+     One interactive canvas for webpages, papers, datasets,           Related sources clustered into topic groups
+     code and notes as nodes                                          Suggested links such as source → topic or question →
+     Each node holds title, link, preview and metadata, and           answer
+     can be moved, grouped and connected                              The researcher can always accept, edit or override
+
+
+
+  C. Notes, Tags and Groups                                          D. Search and View Modes
+     Notes, highlights, comments and tags on nodes and                Search across pages, notes, tags and topics, jumping
+     groups                                                           to the matching node
+     Custom categories by topic, source type or importance,           Full knowledge graph, focused topic view and simple
+     visually distinct on the canvas                                  list or grid
+
+
+
+  E. AI Agent Team                                                   F. Experiment and Reproduction
+     Agents that read, summarize, set up environments, run            Turn a paper, question or idea into a runnable
+     and debug experiments and compare results                        experiment on a laptop CPU or free-tier notebook
+     A controller that picks the right agents and creates or          Handle dependency, data and configuration errors
+     retires specialists                                              Support “what if” questions and explain differences
+     Agents rated on the value of their results                       from reported results
+
+
+
+
+NavUtkarsh × Leo Hackathon | Problem Statements · Online Round                                                           Page 9
+NAVUTKARSH × LEO HACKATHON 2026                                                                Problem Statement 03 | ResearchGraph
+
+
+
+
+  G. Research Memory                                                   H. Control and Transparency
+     Every success, failure and fix saved as a node linked to             Live view of what each agent is doing, why, and how
+     its experiment                                                       well
+     The system learns which directions to try and which                  Inspect, pause, approve, reject or redirect any action
+     agents suit which task                                               Remote monitoring from a mobile or chat interface
+
+
+
+  I. Workspaces, Sharing and Export
+     Multiple independent workspaces with save and
+     resume
+     Sharing with collaborators
+     Export of links, notes and relationships as a document
+
+
+
+4. EXAMPLE JOURNEY
+
+                                                  2 Agents read and cluster
+  1 Add a paper and question              →                                              →     3 Agents run a reproduction
+                                                          sources
+
+   4 Results appear as linked
+                                          →       5 Ask “what if” and re-run             →        6 Save, share or export
+             nodes
+
+
+5. INNOVATION SCOPE
+Teams may enhance the platform with:
+  Reward-based scoring that merges, refines or retires                   Offline-first mode that syncs when a connection returns
+  agents                                                                 Suggestions for the next best experiment
+  Auto-generated research summaries and literature maps                  Replayable timeline of how the map evolved
+  Voice or chat control of the workspace
+
+Prototype data: teams may use open papers, small public datasets and modest compute (a laptop CPU or free-tier
+notebooks). Simulated agent activity is acceptable where full automation is not feasible.
+
+6. EXPECTED OUTCOME
+  Less time lost to tab sprawl, setup and debugging                      Reproducible experiments with recorded successes and
+  A clear, editable view of how sources, ideas and results               failures
+  connect                                                                A researcher who stays in control while the system does
+                                                                         the heavy lifting
+
+
+                                                    F I N A L    C H A L L E N G E
+
+
+         ONE WORKSPACE. ONE TEAM OF AGENTS. SMARTER RESEARCH.
+          Design a single environment where a researcher can organize, run and share their entire research process
+                                         alongside AI agents that keep learning.
+
+
+
+
+NavUtkarsh × Leo Hackathon | Problem Statements · Online Round                                                             Page 10
+NAVUTKARSH × LEO HACKATHON 2026                                                           Problem Statement 03 | ResearchGraph · Brief
+
+
+
+
+     SOLUTION BRIEF         ·   PROBLEM STATEMENT 03             ·   AI AND RESEARCH TOOLS
+
+     ResearchGraph at a glance
+
+1. PROBLEM STATEMENT
+Research is scattered across papers, datasets, code, notebooks, notes and dozens of tabs. Two gaps follow: the
+organization gap (a list of tabs cannot show how ideas, sources and questions connect) and the execution gap (more
+time goes into managing tools and experiments than into the research question). Build one environment that closes
+both: a visual map of the research, worked on by the researcher and a team of AI agents.
+
+   SCOPE A single-researcher workspace that can be shared with collaborators. It must run on a laptop CPU or
+   free-tier cloud resources.
+
+
+2. EXPECTED SOLUTION
+  An interactive canvas where papers, pages, datasets, code and notes become nodes that are clustered into topics and
+  linked automatically.
+  A team of AI agents that read and summarize sources, set up environments, run and debug experiments and compare
+  results, with every success, failure and fix saved as a linked node.
+  A researcher who stays in control: inspect, pause, approve, reject or redirect any agent action.
+
+     Collect        →      Organize       →     Understand           →   Experiment     →        Learn         →        Share
+
+
+3. FEATURES TO BUILD
+  Visual research workspace: nodes with title, link,                     AI agent team: controller that picks agents and creates
+  preview and metadata that can be moved, grouped and                    or retires specialists, agents rated on results
+  connected                                                              Experiment and reproduction: turn a paper, question
+  Automatic organization: topic clusters and suggested                   or idea into a runnable experiment, handle dependency
+  links the researcher can accept, edit or override                      and configuration errors, support “what if”
+  Notes, tags and groups with visually distinct                          Research memory: learns which directions and agents
+  categories                                                             work best
+  Search and view modes: knowledge graph, focused                        Control and transparency: live view of each agent,
+  topic view, list or grid                                               remote monitoring from mobile or chat
+  Workspaces, sharing and export of links, notes and
+  relationships as a document
+
+4. ADDITIONAL POINTS
+Optional enhancements that strengthen innovation. Pick the ones that fit your idea.
+  Reward-based scoring that merges, refines or retires                   Offline-first mode that syncs when a connection returns
+  agents                                                                 Suggestions for the next best experiment
+  Auto-generated research summaries and literature maps                  Replayable timeline of how the map evolved
+  Voice or chat control of the workspace
+
+5. NECESSARY TO IMPLEMENT
+  A working demo of the example journey: add a paper and question → agents read and cluster sources → agents run a
+  reproduction → results appear as linked nodes → ask “what if” and re-run → save, share or export.
+  Runs on a laptop CPU or free-tier notebook; use open papers and small public datasets.
+  Simulated agent activity is acceptable where full automation is not feasible.
+  Agent actions must be visible and controllable by the researcher.
+  Include a short comparison with existing systems and explain what makes your approach different.
+
+
+
+
+NavUtkarsh × Leo Hackathon | Problem Statements · Online Round                                                              Page 11
+NAVUTKARSH × LEO HACKATHON 2026                                                               Problem Statement 04 | FactoryPulse
+
+
+
+
+      PROBLEM               INDUSTRY AND SAFETY
+     STATEMENT
+
+                            FactoryPulse
+      04                    Smart Industrial Workforce, Production and Safety Management Platform
+
+
+
+1. PROBLEM OVERVIEW
+A factory runs on many moving parts at once: workers, shifts, machines, production tasks, safety and maintenance.
+When these are managed separately, the result is poor workforce utilization, unplanned machine downtime, production
+delays and avoidable safety risks.
+
+The challenge is to develop a unified digital platform that connects workforce, machines and production operations in
+one system.
+
+
+   SCOPE Industrial and factory operations, and workforce management.
+
+
+2. OBJECTIVE
+Create a platform that supports the complete factory workflow:
+
+      Plan          →       Assign        →       Produce        →    Monitor         →     Maintain       →       Improve
+
+
+3. KEY FEATURES
+
+  A. Workforce and Shift Management                                  B. Machine Management
+     Worker profiles and skills                                       Machine registry and assignment
+     Shift planning and availability                                  Status: operating, idle or fault
+     Worker allocation and skill-based assignment                     Usage tracking
+     Attendance
+
+
+
+  C. Production Monitoring                                           D. Safety Management
+     Production targets and assigned tasks                            Safety alerts
+     Actual production and progress against target                    Incident and workplace hazard reporting
+     Downtime tracking and performance indicators                     Worker safety records and incident history
+
+
+
+  E. Maintenance Management                                          F. Factory Dashboard
+     Maintenance schedules and service history                        One view of active workers, current shifts, machine
+     Fault reporting and maintenance status                           status, production progress, downtime, safety incidents
+                                                                      and maintenance needs
+     Alerts for upcoming maintenance
+
+
+4. INTELLIGENT FEATURES
+Teams may introduce intelligent systems such as:
+  Predictive Maintenance: use machine usage, history and sensor data to identify machines that may need
+  maintenance.
+
+       Machine Data            →            Analysis             →       Risk / Alert            →        Maintenance
+
+  Workforce–Machine Allocation: recommend suitable worker and machine pairings by matching worker skills, shift
+  availability and machine requirements.
+  Production Alerts: raise alerts for production below target, excessive downtime, worker shortage, upcoming
+  maintenance and safety incidents.
+
+
+NavUtkarsh × Leo Hackathon | Problem Statements · Online Round                                                          Page 12
+NAVUTKARSH × LEO HACKATHON 2026                                                                 Problem Statement 04 | FactoryPulse
+
+
+
+
+5. COMPLETE WORKFLOW
+The end-to-end factory workflow, from setup to performance review:
+
+                                                                                         4 Allocate
+                                 2 Register
+                                                                                         workers to              5 Start
+  1 Factory setup           →    workers and        →      3 Plan shifts        →                       →
+                                                                                        machines and            production
+                                  machines
+                                                                                           tasks
+    6 Monitor                                           8 Detect fault or                                       10 Review
+                                                                                        9 Schedule
+  production and            →   7 Track safety      →     maintenance     →                             →         factory
+                                                                                        maintenance
+  machine status                                             need                                              performance
+
+
+6. EXPECTED OUTCOME
+The solution should give management a single connected view of factory operations and answer six questions at any
+moment:
+
+ #            Question
+
+ 1            Who is working?
+
+ 2            Which machine is running?
+
+ 3            What is being produced?
+
+ 4            How much has been produced?
+
+ 5            Is there a safety issue?
+
+ 6            Which machine needs maintenance?
+
+The goal is to improve workforce utilization, machine availability, production visibility and workplace safety.
+
+7. INNOVATION SCOPE
+Teams may extend the platform using:
+     AI and machine learning                                             Real-time monitoring
+     IoT sensor data                                                     Mobile applications
+     Predictive analytics                                                Voice alerts
+     Computer vision                                                     Automated reporting
+     Digital twins
+
+Prototype data: teams may use simulated machine, worker and production data where real industrial data is
+unavailable.
+
+
+                                                    F I N A L    C H A L L E N G E
+
+
+                            CONNECT PEOPLE. MACHINES. PRODUCTION.
+              Design a smart industrial management platform that links workforce allocation, shift planning, machine
+                          monitoring, production, safety and maintenance into one intelligent system.
+
+
+
+
+NavUtkarsh × Leo Hackathon | Problem Statements · Online Round                                                            Page 13
+NAVUTKARSH × LEO HACKATHON 2026                                                             Problem Statement 04 | FactoryPulse · Brief
+
+
+
+
+     SOLUTION BRIEF         ·   PROBLEM STATEMENT 04             ·   INDUSTRY AND SAFETY
+
+     FactoryPulse at a glance
+
+1. PROBLEM STATEMENT
+A factory runs on workers, shifts, machines, production tasks, safety and maintenance. When these are managed
+separately, the result is poor workforce utilization, unplanned machine downtime, production delays and avoidable
+safety risks. Build a unified digital platform that connects workforce, machines and production operations in one
+system.
+
+   SCOPE Industrial and factory operations, and workforce management.
+
+
+2. EXPECTED SOLUTION
+  One connected view that lets management answer six questions at any moment: who is working, which machine is
+  running, what is being produced, how much, is there a safety issue, and which machine needs maintenance.
+  Skill-based worker and machine allocation, live production tracking against target, and timely safety and maintenance
+  alerts.
+  Better workforce utilization, machine availability, production visibility and workplace safety.
+
+      Plan          →       Assign        →       Produce            →    Monitor       →      Maintain        →       Improve
+
+
+3. FEATURES TO BUILD
+  Workforce and shift management: profiles and skills,                   Safety management: safety alerts, incident and
+  shift planning, skill-based assignment, attendance                     hazard reporting, worker safety records
+  Machine management: registry and assignment,                           Maintenance management: schedules, service
+  status (operating, idle, fault), usage tracking                        history, fault reporting, upcoming-maintenance alerts
+  Production monitoring: targets, actual production and                  Factory dashboard: workers, shifts, machine status,
+  progress, downtime tracking, performance indicators                    production, downtime, safety and maintenance in one
+                                                                         view
+
+4. ADDITIONAL POINTS
+Optional enhancements that strengthen innovation. Pick the ones that fit your idea.
+  AI and machine learning, predictive analytics                          Predictive maintenance: machine data → analysis → risk
+  IoT sensor data and real-time monitoring                               or alert → maintenance
+  Computer vision and digital twins                                      Workforce–machine allocation and production alerts
+                                                                         Mobile applications, voice alerts, automated reporting
+
+5. NECESSARY TO IMPLEMENT
+  A working demo of the workflow: factory setup → register workers and machines → plan shifts → allocate → start
+  production → monitor → track safety → detect fault → schedule maintenance → review performance.
+  A dashboard that answers the six management questions.
+  Simulated machine, worker and production data is acceptable where real industrial data is unavailable.
+  Alerts for production below target, excessive downtime, worker shortage, upcoming maintenance and safety incidents.
+  Include a short comparison with existing systems and explain what makes your approach different.
+
+
+
+
+NavUtkarsh × Leo Hackathon | Problem Statements · Online Round                                                               Page 14
+NAVUTKARSH × LEO HACKATHON 2026                                                                   Problem Statement 05 | OpenForge
+
+
+
+
+      PROBLEM               HARDWARE AND IOT
+     STATEMENT
+
+                            OpenForge
+      05                    Open Innovation Track for Hardware and Embedded Builders
+
+
+
+1. PROBLEM OVERVIEW
+Many real-world problems cannot be solved by software alone. They need sensors that read the physical world,
+controllers that act on it, and connected systems that turn raw signals into decisions. Yet most hackathon problems are
+written for software teams, leaving hardware and embedded builders with little room to show what they can make.
+
+This track is built for them. Hardware, electronics, embedded and IoT builders may either bring their own idea or take
+one of the hardware-suitable problem statements from this booklet and build its physical layer.
+
+
+   SCOPE Any working hardware or embedded system, with a software or dashboard layer that makes its data
+   useful.
+
+
+2. OBJECTIVE
+Build a working hardware solution that follows this loop:
+
+        Sense           →           Process         →            Decide        →           Act           →         Display
+
+The system should read real signals, process them on a device or gateway, make a decision or alert, trigger a physical
+action where relevant, and show the results clearly to a user.
+
+3. TWO WAYS TO PARTICIPATE
+
+  A. Open Innovation                                                  B. Hardware Take on a Problem
+     Pick any real problem in areas such as agriculture,                  Choose one of the problem statements below
+     health and assistive technology, energy, smart homes                 Keep its original goal and add a working physical
+     and cities, safety, environment, transport, education or             component
+     industry
+     Design your own hardware solution
+
+
+ Problem Statement            Fit        Hardware Ideas
+
+                                         QR or RFID ticket gate, platform display board, coach seat-occupancy sensors, station
+ 01 MAHSR Connect             Good
+                                         beacons for indoor guidance, accessibility call button
+
+                                         GPS and RFID trackers for vehicles and containers, crane and equipment health
+ 02 PortSync                  Strong
+                                         sensors, smart dock occupancy sensors, gate pass reader
+
+                                         Software-focused; hardware only as a physical control panel or sensor-fed
+ 03 ResearchGraph             Low
+                                         experiment, if justified
+
+                                         Machine usage and vibration sensors, worker attendance reader, safety wearables,
+ 04 FactoryPulse              Strong
+                                         hazard and gas sensors, production counters, fault indicator lights
+
+
+
+
+NavUtkarsh × Leo Hackathon | Problem Statements · Online Round                                                            Page 15
+NAVUTKARSH × LEO HACKATHON 2026                                                                    Problem Statement 05 | OpenForge
+
+
+
+
+4. WHAT THE SOLUTION SHOULD INCLUDE
+  Hardware layer: sensors, a microcontroller or single-board computer, and an output such as a display, buzzer, relay or
+  motor
+  Connectivity: wired or wireless communication (for example Wi-Fi, Bluetooth or LoRa) with the cloud, a gateway or a
+  local dashboard
+  Software layer: firmware, a data pipeline and a simple dashboard or mobile interface
+  Intelligence (encouraged): threshold alerts, a basic ML model or rule-based decisions
+  Reliability and safety: safe wiring, sensible power handling and graceful behaviour when a sensor or network fails
+  Cost and practicality: a low-cost, easy-to-assemble design that could be built at scale
+
+
+5. INNOVATION SCOPE
+Teams may enhance the solution with:
+  Edge AI that runs on the device                                        Voice, haptic or light feedback for accessibility
+  Low-power and solar-powered designs                                    Custom PCB or 3D-printed enclosure
+  Predictive alerts from sensor trends                                   Mobile app control and notifications
+  Offline-first operation that syncs later
+
+Prototype data: where real deployment is not possible, teams may demonstrate with a test setup, a scaled model or
+simulated inputs, as long as the hardware works live.
+
+6. EXPECTED OUTCOME
+  Reads at least one real physical input and triggers at least one real output
+  Shows live data on a dashboard or screen
+  Includes a short demonstration of a normal case and a fault case
+  Comes with a simple bill of materials and a cost estimate
+
+
+7. JUDGING FOCUS
+
+ Area                                     What judges look for
+
+ Problem and usefulness                   A real problem and a clear user
+
+ Working hardware                         A live, reliable demonstration
+
+ Innovation                               A fresh idea or a smart use of components
+
+ Integration                              Hardware, software and display working together
+
+ Cost and scalability                     Affordable parts and a path to wider use
+
+ Presentation                             Clear explanation, documentation and wiring diagram
+
+
+
+                                                    F I N A L    C H A L L E N G E
+
+
+                               BUILD IT. WIRE IT. MAKE IT MATTER.
+        Design a hardware solution that senses the real world and acts on it, whether it is your own idea or the physical
+                                          side of one of the problems in this booklet.
+
+
+
+
+NavUtkarsh × Leo Hackathon | Problem Statements · Online Round                                                               Page 16
+NAVUTKARSH × LEO HACKATHON 2026                                                                 Problem Statement 05 | OpenForge · Brief
+
+
+
+
+     SOLUTION BRIEF         ·   PROBLEM STATEMENT 05              ·   HARDWARE AND IOT
+
+     OpenForge at a glance
+
+1. PROBLEM STATEMENT
+Many real-world problems cannot be solved by software alone. They need sensors that read the physical world,
+controllers that act on it, and connected systems that turn raw signals into decisions. Most hackathon problems are
+written for software teams, so this track is for hardware, electronics, embedded and IoT builders. Either bring your own
+idea or take a hardware-suitable problem statement from this booklet and build its physical layer.
+
+   SCOPE Any working hardware or embedded system, with a software or dashboard layer that makes its data
+   useful.
+
+
+2. EXPECTED SOLUTION
+  A working hardware solution that reads real signals, processes them on a device or gateway, makes a decision or alert,
+  triggers a physical action and shows the result clearly to a user.
+  A low-cost, easy-to-assemble design that behaves gracefully when a sensor or network fails and could be built at scale.
+  Open Innovation (any real problem) or Hardware Take on a Problem (add a physical component to one of the other
+  problem statements).
+
+        Sense           →         Process           →            Decide          →           Act            →          Display
+
+
+3. FEATURES TO BUILD
+  Hardware layer: sensors, a microcontroller or                           Software layer: firmware, data pipeline, simple
+  single-board computer, and an output such as a display,                 dashboard or mobile interface
+  buzzer, relay or motor                                                  Intelligence (encouraged): threshold alerts, a basic
+  Connectivity: Wi-Fi, Bluetooth or LoRa to the cloud, a                  ML model or rule-based decisions
+  gateway or a local dashboard                                            Reliability, safety, cost: safe wiring, sensible power
+                                                                          handling, low-cost design
+
+4. ADDITIONAL POINTS
+Optional enhancements that strengthen innovation. Pick the ones that fit your idea.
+  Edge AI that runs on the device                                         Voice, haptic or light feedback for accessibility
+  Low-power and solar-powered designs                                     Custom PCB or 3D-printed enclosure
+  Predictive alerts from sensor trends                                    Mobile app control and notifications
+  Offline-first operation that syncs later
+
+5. NECESSARY TO IMPLEMENT
+  Reads at least one real physical input and triggers at least one real output.
+  Shows live data on a dashboard or screen.
+  Includes a short demonstration of a normal case and a fault case.
+  Comes with a simple bill of materials, a cost estimate, documentation and a wiring diagram.
+  A test setup, scaled model or simulated inputs are acceptable, as long as the hardware works live.
+
+
+
+
+NavUtkarsh × Leo Hackathon | Problem Statements · Online Round                                                                Page 17
+NAVUTKARSH × LEO HACKATHON 2026                                                                       Good luck
+
+
+
+
+                                                        T H A N K   Y O U
+
+
+
+Ideas today, for a better tomorrow.
+                        Pick your problem. Build with purpose. Show us what you can create.
+
+                                                IDEA • BUILD • IMPACT
+
+                                 Join the community and keep up with every update
+
+
+    J   O   I   N   U   S                                             V   I   S   I   T   T   H   E
+
+    WhatsApp Community                                                Hackathon Portal
+    https://chat.whatsapp.com/FWNxT0x1ZGYA6KPFBgyjrL                  https://navutkarsh.pages.dev/
+
+
+
+                                 NavUtkarsh × Leo Hackathon · Innovation for a Brighter Tomorrow
+
+
+
+
+NavUtkarsh × Leo Hackathon | Problem Statements · Online Round                                        Page 18
+
