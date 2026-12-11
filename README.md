@@ -4,6 +4,9 @@
 
 **A live digital twin of a container port, and a decision engine that plans it, proves the plan, and lets the operator decide.**
 
+<a href="https://sangam-portsync.vercel.app"><img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&size=18&duration=2600&pause=900&color=1D3CFF&center=true&vCenter=true&width=760&lines=Sense+%E2%86%92+Simulate+%E2%86%92+Decide+%E2%86%92+Prove+%E2%86%92+Act;One+live+twin+for+berth%2C+crane%2C+truck%2C+yard+and+rail;Every+plan+proved+on+a+ghost+port+before+anyone+acts;Solvers+decide.+The+operator+has+the+last+word." alt="Sense, simulate, decide, prove, act"></a>
+
+[![Watch the demo](https://img.shields.io/badge/▶_watch_the_demo-3:40-c81e1e?style=flat-square&logo=youtube&logoColor=white)](https://youtu.be/gtF9zCbHehM)
 [![Live demo](https://img.shields.io/badge/live_demo-sangam--portsync.vercel.app-1d3cff?style=flat-square)](https://sangam-portsync.vercel.app)
 [![Judge tour](https://img.shields.io/badge/start-the_judge_tour-09090b?style=flat-square)](https://sangam-portsync.vercel.app/twin?tour=1&s=1)
 ![Tests](https://img.shields.io/badge/tests-35_passing-0f7b4b?style=flat-square)
@@ -14,7 +17,26 @@ NavUtkarsh × Leo Hackathon 2026 · **PS-02 PortSync** · Round 1
 
 </div>
 
-<p align="center"><img src="docs/assets/demo.gif" alt="A tour of Sangam: the live twin, a crane fault, the decision anatomy, the proof and the vision" width="86%"></p>
+## 🎬 Watch the demo (3:40)
+
+<p align="center">
+  <a href="https://youtu.be/gtF9zCbHehM"><img src="docs/assets/video-poster.jpg" alt="Watch the Sangam demo video on YouTube" width="78%"></a>
+</p>
+
+<p align="center"><sub>Problem → idea → deck → live prototype → proof → roadmap. Narrated, real footage of the live site, captions on.</sub></p>
+
+<div align="center">
+
+| | Chapter | | Chapter |
+|---|---|---|---|
+| [`0:00`](https://youtu.be/gtF9zCbHehM?t=0) | The problem: ships wait, cranes idle | [`1:26`](https://youtu.be/gtF9zCbHehM?t=86) | **Live demo**: run the day, break a crane, approve |
+| [`0:23`](https://youtu.be/gtF9zCbHehM?t=23) | Why: 48.84 h vs 27.43 h | [`2:56`](https://youtu.be/gtF9zCbHehM?t=176) | Proof: 30 paired simulated days |
+| [`0:40`](https://youtu.be/gtF9zCbHehM?t=40) | Problem statement 02, PortSync | [`3:13`](https://youtu.be/gtF9zCbHehM?t=193) | What's next: pilot, driver app, Vadhavan |
+| [`0:52`](https://youtu.be/gtF9zCbHehM?t=52) | Sangam: how it works | [`3:29`](https://youtu.be/gtF9zCbHehM?t=209) | Try it yourself |
+
+</div>
+
+<p align="center"><img src="docs/assets/video-preview.gif" alt="22 seconds from the video: the live twin runs the day, then a crane breaks" width="88%"><br><sub>22 seconds from the video: the twin runs the day, then a crane breaks.</sub></p>
 
 ---
 
@@ -25,6 +47,8 @@ India's major ports take **48.84 h** on average to turn a ship around; the best,
 ## The idea
 
 **Sangam** is one live twin of the port plus one decision engine, the **Conductor**. It plans berth, cranes, trucks, drivers, yard and trains *together*, tests each plan on a copy of the port, and shows the operator exactly how many minutes it saves. The operator approves or overrides. **Solvers decide, models predict, a language model (later) only explains, and the human has the last word.**
+
+<p align="center"><img src="docs/assets/loop.svg" alt="The loop: sense, simulate, decide, prove, act, then back to sense" width="100%"></p>
 
 Four things set it apart:
 
@@ -66,6 +90,8 @@ Everything marked ✅ is working on simulated data and carries a `sim` or `est.`
 </table>
 
 ## The proof (read from `data/proof/latest.json`, 30 simulated days, paired, 95% range)
+
+<p align="center"><img src="docs/assets/proof.svg" alt="Manual vs Sangam over 30 paired simulated days: turnaround, anchorage wait and crane idle fall; truck idle rises" width="100%"></p>
 
 | Measure | Manual | Conductor | Difference (95% range) |
 |---|---|---|---|
@@ -116,6 +142,10 @@ flowchart LR
 
 Roadmap: prototype (Dec 2026) → finale → shadow pilot at one terminal (H1 2027) → live pilot (H2 2027) → several terminals, ready for Vadhavan phase 1 (2028 to 2030). The full production design is in [`docs/03-SYSTEM/VISION-ARCHITECTURE.md`](docs/03-SYSTEM/VISION-ARCHITECTURE.md).
 
+## Demo video: how it was made
+
+The video in [`video/`](video/README.md) is built from code: a script of 23 spoken lines, an Indian English voice (Fish Audio TTS, best of two takes per line, checked by Whisper), real Playwright recordings of the live site ([`tools/record-clips.mjs`](tools/record-clips.mjs)), slides from the team deck, and a Remotion edit where every caption and graphic is timed to the spoken word. The music is original and generated in code, and the mix is mastered to -14 LUFS.
+
 ## Run it
 
 ```bash
@@ -139,7 +169,8 @@ data/           scenario, port layout, proof output
 content/        copy, sources, tour guides, vision modules
 lib/            store, URL-param parsers, formatting
 tests/          vitest
-tools/          proof runner, screenshots, e2e smoke journey, demo recorder
+tools/          proof runner, screenshots, e2e smoke journey, demo and video clip recorders
+video/          the demo video as code: script, voice tools, Remotion edit (see video/README.md)
 docs/           00-START-HERE → 01-BUSINESS → 02-PRODUCT → 03-SYSTEM → 04-DELIVERY (the project notebook)
 AGENTS.md       operating rules for AI agents working in this repo
 ```

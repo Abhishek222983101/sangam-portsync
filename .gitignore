@@ -16,3 +16,9 @@ share/
 docs/screens/
 graft/
 skills-lock.json
+video/node_modules/
+video/vo/
+video/public/*.wav
+video/public/rec/
+video/out/
+__pycache__/

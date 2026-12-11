@@ -5,6 +5,7 @@ import { PipelineHero } from "@/components/landing/PipelineHero";
 import { Frame } from "@/components/landing/Frame";
 import { Reveal } from "@/components/landing/Reveal";
 import { JudgePath } from "@/components/landing/JudgePath";
+import { LoopScroll } from "@/components/landing/LoopScroll";
 import { Faq, FinalCta, OneRule, ProofStrip, ScopeSplit, SectionHead, UsedMarquee, WhyNow } from "@/components/landing/LandingSections";
 import { SOURCES } from "@/content/sources";
 import { ProofChip } from "@/components/kit";
@@ -20,6 +21,7 @@ export default async function Home() {
     <>
       <PipelineHero />
       <UsedMarquee />
+      <Frame id="how" inner="!py-0"><div className="sec-pad"><LoopScroll /></div></Frame>
       <Frame id="judge" tone="muted" inner="!py-0">
         <div className="sec-pad"><Reveal>
           <SectionHead eyebrow="Try it in 2 minutes" title="Seven stops, one shipment." sub="The booklet's flow, from a ship arriving to a train leaving. Each stop opens a working page." />

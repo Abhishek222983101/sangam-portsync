@@ -1,0 +1,146 @@
+[
+ {
+  "id": "L01",
+  "scene": "story",
+  "text": "It's six in the morning at a busy Indian port. A container ship has just dropped anchor, [break] and it's going to sit there for hours, even though half the cranes on the quay are doing nothing.",
+  "check": "It's six in the morning at a busy Indian port. A container ship has just dropped anchor, and it's going to sit there for hours, even though half the cranes on the quay are doing nothing."
+ },
+ {
+  "id": "L02",
+  "scene": "story",
+  "text": "Why? Because the berth was planned on one sheet, the cranes on another, the trucks over the radio, and the train by phone. [break] Nobody sees the whole picture.",
+  "check": "Why? Because the berth was planned on one sheet, the cranes on another, the trucks over the radio, and the train by phone. Nobody sees the whole picture."
+ },
+ {
+  "id": "L03",
+  "scene": "numbers",
+  "text": "And it shows. A ship spends about forty-nine hours turning around at India's major ports, [break] while the best port in the country does it in about twenty-seven.",
+  "check": "And it shows. A ship spends about forty-nine hours turning around at India's major ports, while the best port in the country does it in about twenty-seven."
+ },
+ {
+  "id": "L04",
+  "scene": "numbers",
+  "text": "That gap isn't cranes or concrete. It's how the handoffs between them are planned.",
+  "check": "That gap isn't cranes or concrete. It's how the handoffs between them are planned."
+ },
+ {
+  "id": "L05",
+  "scene": "ps",
+  "text": "That's exactly what problem statement two, PortSync, asks for: one live digital twin of the port, that keeps berth, crane, truck, yard and rail in sync.",
+  "check": "That's exactly what problem statement two, PortSync, asks for: one live digital twin of the port, that keeps berth, crane, truck, yard and rail in sync."
+ },
+ {
+  "id": "L06",
+  "scene": "logo",
+  "text": "[confident] So we built Sungum.",
+  "check": "So we built Sangam.",
+  "caption": "So we built Sangam."
+ },
+ {
+  "id": "L07",
+  "scene": "slide3",
+  "text": "Sungum runs one loop. It senses the port, simulates it, decides the next move, proves that move on a ghost copy of the port, [break] and only then asks the operator to act.",
+  "check": "Sangam runs one loop. It senses the port, simulates it, decides the next move, proves that move on a ghost copy of the port, and only then asks the operator to act.",
+  "caption": "Sangam runs one loop. It senses the port, simulates it, decides the next move, proves that move on a ghost copy of the port, and only then asks the operator to act."
+ },
+ {
+  "id": "L08",
+  "scene": "slide4",
+  "text": "Today's tools each optimise one silo. A terminal system plans berths, a port community system moves messages. [break] We plan the handoffs between them.",
+  "check": "Today's tools each optimise one silo. A terminal system plans berths, a port community system moves messages. We plan the handoffs between them."
+ },
+ {
+  "id": "L09",
+  "scene": "principle",
+  "text": "And there's one rule we never break. Solvers decide, [break] the operator has the last word.",
+  "check": "And there's one rule we never break. Solvers decide, the operator has the last word."
+ },
+ {
+  "id": "L10",
+  "scene": "d-landing",
+  "text": "Let's see it live. This is the working prototype, open to anyone, no login.",
+  "check": "Let's see it live. This is the working prototype, open to anyone, no login."
+ },
+ {
+  "id": "L11",
+  "scene": "d-twin",
+  "text": "Here is the twin. Six ship berths, eighteen cranes, sixty trucks and a rail siding, all running a full simulated day.",
+  "check": "Here is the twin. Six ship berths, eighteen cranes, sixty trucks and a rail siding, all running a full simulated day."
+ },
+ {
+  "id": "L12",
+  "scene": "d-twin",
+  "text": "Ships arrive in waves, cranes work them, trucks carry each box to the yard, [break] and the health score up top tells you how the port is doing right now.",
+  "check": "Ships arrive in waves, cranes work them, trucks carry each box to the yard, and the health score up top tells you how the port is doing right now."
+ },
+ {
+  "id": "L13",
+  "scene": "d-fault",
+  "text": "Now let's break something. A crane fails in the middle of a busy shift.",
+  "check": "Now let's break something. A crane fails in the middle of a busy shift."
+ },
+ {
+  "id": "L14",
+  "scene": "d-fault",
+  "text": "Sungum doesn't just raise an alarm. It forks the port, tries keeping the old plan against a full re-plan, [break] and shows you how many ship minutes each one costs.",
+  "check": "Sangam doesn't just raise an alarm. It forks the port, tries keeping the old plan against a full re-plan, and shows you how many ship minutes each one costs.",
+  "caption": "Sangam doesn't just raise an alarm. It forks the port, tries keeping the old plan against a full re-plan, and shows you how many ship minutes each one costs."
+ },
+ {
+  "id": "L15",
+  "scene": "d-decision",
+  "text": "Every decision opens up like this. What it saw, every option it scored, why the others were rejected, [break] and the safety checks it passed.",
+  "check": "Every decision opens up like this. What it saw, every option it scored, why the others were rejected, and the safety checks it passed."
+ },
+ {
+  "id": "L16",
+  "scene": "d-decision",
+  "text": "The operator approves it, or overrides it with a reason. Nothing moves on its own.",
+  "check": "The operator approves it, or overrides it with a reason. Nothing moves on its own."
+ },
+ {
+  "id": "L17",
+  "scene": "d-ops",
+  "text": "Ops shows the rest of the chain: the truck fleet with fuel and driver hours, the yard filling block by block, [break] and the trains, so a rake never leaves half empty.",
+  "check": "Ops shows the rest of the chain: the truck fleet with fuel and driver hours, the yard filling block by block, and the trains, so a rake never leaves half empty."
+ },
+ {
+  "id": "L18",
+  "scene": "d-containers",
+  "text": "And anyone can ask where a box is. Type a container number, even a messy one, and you get its whole journey.",
+  "check": "And anyone can ask where a box is. Type a container number, even a messy one, and you get its whole journey."
+ },
+ {
+  "id": "L19",
+  "scene": "d-proof",
+  "text": "But a demo can be cherry-picked, so we don't ask you to trust it. The proof page runs thirty simulated days, the same days, once the manual way and once with Sungum.",
+  "check": "But a demo can be cherry-picked, so we don't ask you to trust it. The proof page runs thirty simulated days, the same days, once the manual way and once with Sangam.",
+  "caption": "But a demo can be cherry-picked, so we don't ask you to trust it. The proof page runs thirty simulated days, the same days, once the manual way and once with Sangam."
+ },
+ {
+  "id": "L20",
+  "scene": "stats",
+  "text": "Ship turnaround drops from about eighty-one minutes to sixty-five, and crane idle time falls from fifty-one percent to thirty-two.",
+  "check": "Ship turnaround drops from about eighty-one minutes to sixty-five, and crane idle time falls from fifty-one percent to thirty-two."
+ },
+ {
+  "id": "L21",
+  "scene": "stats",
+  "text": "And we show what got worse too. Trucks wait longer under the cranes, [break] and that's on the page, not hidden.",
+  "check": "And we show what got worse too. Trucks wait longer under the cranes, and that's on the page, not hidden."
+ },
+ {
+  "id": "L22",
+  "scene": "future",
+  "text": "Next, we plug in real ship tracking and terminal data, run a three-month shadow pilot at one terminal, then a driver app, [break] and then a brand new port like Vaadhavan, running on a live twin from day one.",
+  "check": "Next, we plug in real ship tracking and terminal data, run a three-month shadow pilot at one terminal, then a driver app, and then a brand new port like Vadhavan, running on a live twin from day one.",
+  "caption": "Next, we plug in real ship tracking and terminal data, run a three-month shadow pilot at one terminal, then a driver app, and then a brand new port like Vadhavan, running on a live twin from day one."
+ },
+ {
+  "id": "L23",
+  "scene": "close",
+  "text": "Sungum. Every berth, crane and truck, in one live plan. [break] Try it yourself at the link below.",
+  "check": "Sangam. Every berth, crane and truck, in one live plan. Try it yourself at the link below.",
+  "caption": "Sangam. Every berth, crane and truck, in one live plan. Try it yourself at the link below."
+ }
+]

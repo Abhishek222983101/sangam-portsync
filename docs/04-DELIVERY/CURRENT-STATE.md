@@ -22,3 +22,7 @@ last_updated: 2026-12-11
 - Fuel gap is partly mechanical (baseline detours); treat as simulation output.
 - Conductor lending of B6 (maintenance) cranes to B5 is allowed.
 - Security: strict CSP, no server routes, URL params and worker messages validated, `pnpm audit --prod` clean, semgrep clean.
+
+## 11 Dec, 23:00 update [OBSERVED]
+- Landing: new scroll-driven "How it works" (`components/landing/LoopScroll.tsx`, 5 steps, sticky diagram labelled example), staggered scroll-in on Why now and One rule, growing turnaround bars (`InView.tsx`). Deployed; e2e 21/21 on the production build.
+- Demo video: `video/out/sangam-demo.mp4` (3:39.8, 1080p, -14 LUFS), copy at `~/Downloads/Sangam_Demo_Video.mp4`. AI voice (Fish TTS). Plan and rebuild steps in `video/README.md`.

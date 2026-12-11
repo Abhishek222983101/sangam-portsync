@@ -1,7 +1,7 @@
 // End-to-end smoke journey against a running server: node tools/e2e.mjs http://localhost:3111
 import { chromium } from "playwright";
 const base = process.argv[2] ?? "http://localhost:3111";
-const b = await chromium.launch(); const p = await b.newPage({ viewport: { width: 1440, height: 900 } });
+const b = await chromium.launch({ executablePath: process.env.HOME + "/.cache/ms-playwright/chromium-1259/chrome-linux64/chrome" }); const p = await b.newPage({ viewport: { width: 1440, height: 900 } });
 const errs = []; p.on("console", (m) => m.type() === "error" && errs.push(m.text())); p.on("pageerror", (e) => errs.push(String(e)));
 const ok = (n, c, x = "") => { console.log((c ? "PASS " : "FAIL ") + n + (x ? " · " + x : "")); if (!c) process.exitCode = 1; };
 await p.goto(base + "/twin", { waitUntil: "networkidle" });

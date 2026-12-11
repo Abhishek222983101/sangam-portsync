@@ -12,6 +12,7 @@ import { SCOPE, USED_BUILT, USED_PLANNED } from "@/content/landing";
 import type { ProofResult } from "@/engine/types";
 import { num } from "@/lib/format";
 import { cn } from "@/lib/utils";
+import { GrowBar, InView } from "./InView";
 
 export function SectionHead({ eyebrow, title, sub, center }: { eyebrow: string; title: string; sub?: string; center?: boolean }) {
   return (
@@ -29,27 +30,29 @@ export function WhyNow() {
     <div>
       <SectionHead eyebrow="Why now" title="The gap is coordination, and a new port is coming." />
       <div className="mt-10 grid gap-5 md:grid-cols-2">
-        <Fact
+        <InView i={0} className="flex"><Fact
+          bars={[["All major ports", 100, "bg-ink"], ["JNPA", 56.2, "bg-signal"]]}
           big="48.84 h" tag="All major ports, FY26" vs="JNPA, the best: 27.43 h"
           text="Average time to turn a ship around at India's major ports. The best port in the country does it in a little over half that. The difference is not cranes or concrete: it is how berth, crane, truck, yard and rail are planned."
           href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2296102" label="Lok Sabha Q.3331, 7 Aug 2026"
-        />
-        <Fact
+        /></InView>
+        <InView i={1} className="flex"><Fact
           big="₹76,220 cr" tag="Vadhavan, Palghar" vs="298 million tonnes a year"
           text="A new major port is planned in Palghar district, the same district as Boisar, with the first phase targeted for 2030. A port built from scratch can run on a live twin from its first day."
           href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2294245" label="PIB, 4 Aug 2026"
-        />
+        /></InView>
       </div>
     </div>
   );
 }
-function Fact({ big, tag, vs, text, href, label }: { big: string; tag: string; vs: string; text: string; href: string; label: string }) {
+function Fact({ big, tag, vs, text, href, label, bars }: { big: string; tag: string; vs: string; text: string; href: string; label: string; bars?: [string, number, string][] }) {
   return (
-    <figure className="flex flex-col justify-between rounded-2xl border border-hairline-strong bg-surface p-6 md:p-8">
+    <figure className="relative flex w-full flex-col justify-between rounded-2xl border border-hairline-strong bg-surface p-6 transition-[border-color,transform] duration-300 hover:-translate-y-0.5 hover:border-ink/30 md:p-8">
       <div>
         <p className="font-mono text-[13px] text-muted-foreground">{tag}</p>
         <p className="font-display mt-3 text-[64px] leading-none tabular md:text-[84px]">{big}</p>
         <p className="mt-2 font-mono text-[14px] text-stamp">{vs}</p>
+        {bars && <div className="mt-5 grid gap-2.5">{bars.map(([k, v, c], i) => <div key={k} className="grid grid-cols-[120px_1fr] items-center gap-3 font-mono text-[12px] text-muted-foreground"><span>{k}</span><GrowBar pct={v} className={c} delay={0.2 + i * 0.25} /></div>)}</div>}
         <p className="mt-5 text-[17px] leading-[1.6] text-muted-ink">{text}</p>
       </div>
       <figcaption className="mt-6"><ProofChip href={href} label={label} /></figcaption>
@@ -102,18 +105,18 @@ export function OneRule() {
     <div>
       <SectionHead eyebrow="The one rule" title="Solvers decide. The operator has the last word." />
       <div className="mt-10 grid items-stretch gap-3 md:mt-14 md:grid-cols-[1fr_auto_1.2fr_auto_1fr] md:gap-0">
-        <RuleCard n="1" title="Models predict" lines={["ETA, fault risk, dwell", "Always with a range", "Never act alone"]} />
+        <InView i={0} className="flex [&>*]:w-full"><RuleCard n="1" title="Models predict" lines={["ETA, fault risk, dwell", "Always with a range", "Never act alone"]} /></InView>
         <Wire />
-        <div className="rounded-lg border border-signal/40 bg-brand-soft p-6">
-          <p className="font-mono text-[14px] text-signal">solvers decide</p>
+        <InView i={1} className="flex [&>*]:w-full"><div className="rounded-lg border border-signal/40 bg-brand-soft p-6 shadow-[0_0_0_4px_var(--brand-soft)]">
+          <p className="font-mono text-[14px] text-signal">2 · solvers decide</p>
           <ul className="mt-3 grid gap-3 text-[17px]">
             {[["Berth and cranes", "scored, rules first"], ["Trucks and drivers", "matched together"], ["Every plan", "tested on a ghost port"]].map(([a, b]) => (
               <li key={a} className="flex items-baseline gap-2"><span className="size-1.5 shrink-0 translate-y-[-2px] bg-signal" /><span><b className="font-medium">{a}</b> <span className="text-muted-foreground">{b}</span></span></li>
             ))}
           </ul>
-        </div>
+        </div></InView>
         <Wire />
-        <div className="rounded-lg border border-hairline bg-surface p-6">
+        <InView i={2} className="flex [&>*]:w-full"><div className="rounded-lg border border-hairline bg-surface p-6">
           <p className="font-mono text-[14px] text-muted-foreground">3 · the operator</p>
           <ul className="mt-3 grid gap-3 text-[17px]">
             <li className="flex gap-2"><Check className="mt-1 size-4 shrink-0 text-good" strokeWidth={2.25} /> Approves or overrides</li>
@@ -121,7 +124,7 @@ export function OneRule() {
             <li className="flex gap-2"><X className="mt-1 size-4 shrink-0 text-risk" strokeWidth={2.25} /> Sangam never writes to equipment</li>
             <li className="flex gap-2"><X className="mt-1 size-4 shrink-0 text-risk" strokeWidth={2.25} /> A language model never decides</li>
           </ul>
-        </div>
+        </div></InView>
       </div>
     </div>
   );
