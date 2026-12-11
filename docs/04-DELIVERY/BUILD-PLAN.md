@@ -7,7 +7,6 @@ last_updated: 2026-12-11
 # Sangam prototype: build plan
 **Status 11 Dec 2026: all phases built and live at https://sangam-portsync.vercel.app. Deviations from the plan (honest list):**
 - Repo layout is root-level (`app/ components/ engine/ worker/ ...`), not `src/` (D-12).
-- Berth timeline (Gantt) was the stretch goal: **not built**. `/berths` is the board only.
 - What-if compare shows KPI deltas and a ship-minutes headline, **not** two mini twins. (Two replay twins are on `/proof`.)
 - Pipeline hero has 5 inputs and 4 outputs (fixed by the 21st component's path layout), not 6.
 - Deep links to a non-twin page pre-run the first simulated hour so the page has content.

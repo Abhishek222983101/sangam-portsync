@@ -14,7 +14,7 @@ last_updated: 2026-12-11
 | Judge tour (7 stops, deep links) | REAL | e2e walks all stops to `/proof` |
 | Proof numbers | REAL (simulated days) | `data/proof/latest.json`, 30 seeds; headline: turnaround 81.5 → 65.0 min (−16.6, 95% range −18.3 to −14.9); crane idle 50.6 → 31.8 %; truck idle is 7 pts WORSE under the Conductor |
 | Forecasts, predictive maintenance, IoT, PCS1x/Sagar Setu/ICEGATE/FOIS, driver app, language-model explainer | NOT BUILT: shown as `planned` | `/vision` |
-| Berth Gantt, two mini twins in the what-if compare | NOT BUILT | |
+| Two mini twins in the what-if compare | NOT BUILT (KPI deltas shown; two replay twins are on /proof) | |
 
 ## Known limits [OBSERVED]
 - All moves are discharge moves; yard fill stays about 19%, so yard congestion rarely bites.
